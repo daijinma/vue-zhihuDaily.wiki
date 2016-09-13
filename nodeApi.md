@@ -1,4 +1,5 @@
 ## 目前 api 在公司 110 测试机上  
+转自 [iKrelve/KuaiHu](https://github.com/iKrelve/KuaiHu/blob/master/%E7%9F%A5%E4%B9%8E%E6%97%A5%E6%8A%A5API.md)
 ### 1. 最新消息
 * URL: `/_api/news/latest`  
 * 响应实例：
