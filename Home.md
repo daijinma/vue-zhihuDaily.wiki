@@ -1,1 +1,1 @@
-Welcome to the vue-zhihuDaily wiki!
+[API文档](https://github.com/daijinma/vue-zhihuDaily/wiki/nodeApi)
